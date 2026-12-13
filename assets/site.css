@@ -102,6 +102,7 @@ tbody th{color:var(--purple);font-size:13px;text-transform:uppercase;letter-spac
 .form-box #success-message{background:rgba(92,240,0,.12)!important;border:1px solid var(--lime)!important;color:var(--white)!important}
 .form-box #error-message{background:rgba(255,90,90,.12)!important;border:1px solid #FF8A8A!important;color:var(--white)!important}
 .form-box .input--hidden{position:absolute!important;left:-9999px!important}
+.form-box .sib-hide-loader-icon{display:none}.form-box .progress-indicator__icon{fill:currentColor;margin-right:8px;animation:i2hspin 1s linear infinite}@keyframes i2hspin{to{transform:rotate(360deg)}}
 .form-box .sib-form-message-panel{display:none}.form-box .sib-form-message-panel--active{display:block}
 .form-box .input_replaced{position:absolute;opacity:0;width:1px;height:1px}
 .form-box .radio-button,.form-box .checkbox{display:inline-block;width:18px;height:18px;border:2px solid var(--purple);position:relative}.form-box .radio-button{border-radius:50%}
