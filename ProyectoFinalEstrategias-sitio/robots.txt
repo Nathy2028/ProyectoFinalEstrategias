@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nathy2028.github.io/ProyectoFinalEstrategias/sitemap.xml
